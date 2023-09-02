@@ -10,6 +10,7 @@
 
    1. 下载符合你操作系统的 [hysteria2 核心](https://github.com/apernet/hysteria/releases/tag/app%2Fv2.0.0)
 
+
       如果你的设备支持 axv ，优先下载 axv 版本，如果你不知道如何选择，请看[这篇文档](https://hysteria.network/zh/docs/getting-started/Installation/)
 
    2.  NekoRay「 首选项 -- 打开配置目录」将下载的核心拖进去
