@@ -1,3 +1,5 @@
+> 5 分钟上手教程
+
 1. 下载最新版 [NekoRay 客户端](https://github.com/MatsuriDayo/nekoray/releases/tag/3.19)，支持 Win 和 Linux
 
 2. 处理 NekoRay 基础环境（以默认的 XRay 界面为例）
