@@ -17,9 +17,9 @@
        ![image](https://github.com/QIN2DIM/hy2/assets/62018067/8d345318-2c3d-4d18-ab7f-0efaf9443a4a)
 
 
-   3. NekoRay「首选项 -- 基本设置 -- 其他核心」点击「添加」，选择你刚拖进来的可执行文件，命名为 `hysteria2`
-      
-      此处命名可随意设置，但你需要知道自己写了什么，因为接下来会用到
+   3. NekoRay「首选项 -- 基本设置 -- 其他核心」点击「添加」，「选择」你刚拖进来的可执行文件
+
+      你可以将它命名为 `hysteria2`。此处命名可随意设置，但你需要知道自己写了什么，接下来会用到。
        
       <img width="40%" src = "https://github.com/QIN2DIM/hy2/assets/62018067/2ae66bfe-bb75-4e2a-a128-6ee0aca97183" />
 
